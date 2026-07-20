@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sabor & Afeto Gastronomia — Catering e buffet para casamentos, eventos corporativos, festas e celebrações em Gravataí, RS." />
+  <meta name="theme-color" content="#3d0e0e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Sabor &amp; Afeto Gastronomia | Catering &amp; Buffet — Gravataí, RS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#inicio">Sabor <em>&amp;</em> Afeto</a>
+    <div class="nav-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+      <a href="#" class="nav-cta-btn" data-modal-trigger>Orçamento</a>
+    </div>
+    <button
+      class="hamburger"
+      id="hamburger"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+      aria-controls="mobileMenu"
+      data-menu-toggle
+    >
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- FIX: Mobile menu is NOT inside nav (avoids iOS sticky-nav scroll bugs) -->
+<div
+  class="mobile-menu"
+  id="mobileMenu"
+  role="navigation"
+  aria-label="Menu mobile"
+>
+  <a href="#servicos" data-close-menu>Serviços</a>
+  <a href="#cardapio" data-close-menu>Cardápio</a>
+  <a href="#sobre" data-close-menu>Sobre nós</a>
+  <a href="#depoimentos" data-close-menu>Depoimentos</a>
+  <a href="#contato" data-close-menu>Contato</a>
+  <a href="#" class="m-cta" data-menu-modal-trigger>Solicitar Orçamento</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <!-- FIX: BG image inline via CSS attribute for instant load on mobile -->
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Gastronomia &amp; Eventos</div>
+    <h1>Sabor <em>&amp;</em><br>Afeto</h1>
+    <p class="hero-desc">Gastronomia que abraça, experiências que emocionam. Cada evento é criado com ingredientes frescos, técnica apurada e muito carinho.</p>
+    <div class="hero-btns">
+      <a class="btn btn-gold" href="#" data-modal-trigger>Solicitar Orçamento</a>
+      <a class="btn btn-ghost-light" href="#servicos">Nossos serviços</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PHOTO BAND ===== -->
+<div class="photo-band" aria-hidden="true">
+  <div class="pb-item pb-main">
+    <img
+      src="img/imagem-02.jpg"
+      alt="Mesa de antepastos com burrata e tomatinhos"
+      loading="lazy"
+      decoding="async"
+    />
+    <div class="pb-overlay"></div>
+  </div>
+  <div class="pb-item pb-side">
+    <img
+      src="img/imagem-03.jpg"
+      alt="Finger foods e canapés"
+      loading="lazy"
+      decoding="async"
+    />
+    <div class="pb-overlay"></div>
+  </div>
+  <div class="pb-item pb-side">
+    <img
+      src="img/imagem-04.jpg"
+      alt="Serviço de buffet"
+      loading="lazy"
+      decoding="async"
+    />
+    <div class="pb-overlay"></div>
+  </div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section class="section bg-cream" id="servicos">
+  <div class="container">
+    <div class="services-wrap">
+      <div class="reveal-left">
+        <div class="s-label">O que oferecemos</div>
+        <h2 class="s-title">Cada evento merece<br><em>uma experiência única</em></h2>
+        <p class="s-desc s-desc-spaced">Da produção ao serviço, cuidamos de cada detalhe para que você aproveite cada momento.</p>
+        <div class="service-list">
+          <div class="service-item">
+            <div class="s-icon" aria-hidden="true">🥂</div>
+            <div>
+              <h3>Casamentos</h3>
+              <p>Cardápios sofisticados e personalizados para o dia mais especial da sua vida</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="s-icon" aria-hidden="true">🏢</div>
+            <div>
+              <h3>Eventos Corporativos</h3>
+              <p>Catering completo para reuniões, confraternizações e lançamentos de produtos</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="s-icon" aria-hidden="true">🎂</div>
+            <div>
+              <h3>Festas &amp; Celebrações</h3>
+              <p>Aniversários, formaturas e momentos únicos com muito sabor e criatividade</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="s-icon" aria-hidden="true">☕</div>
+            <div>
+              <h3>Coffee Break</h3>
+              <p>Momentos de pausa com apresentação impecável e sabor incomparável</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="s-icon" aria-hidden="true">🎉</div>
+            <div>
+              <h3>Eventos Sociais</h3>
+              <p>Chás, baby showers, comemorações íntimas e muito mais com afeto</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="services-visual reveal-right">
+        <img
+          src="img/imagem-04.jpg"
+          alt="Serviço profissional de gastronomia"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="sv-badge">
+          <div class="sv-badge-icon" aria-hidden="true">🏆</div>
+          <div class="sv-badge-text">
+            <strong>Serviço Premium</strong>
+            <span>Do planejamento ao último prato</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="section menu-section" id="cardapio">
+  <div class="container">
+    <div class="menu-header reveal">
+      <div>
+        <div class="s-label">Nosso Cardápio</div>
+        <h2 class="s-title s-title-compact">Ingredientes frescos,<br><em>sabor inesquecível</em></h2>
+        <p class="s-desc">Preparo artesanal com técnica e muito carinho em cada detalhe</p>
+      </div>
+      <a class="btn btn-gold btn-sm" href="#" data-modal-trigger>Ver cardápio completo</a>
+    </div>
+    <div class="menu-showcase reveal">
+      <div class="mc">
+        <img
+          src="img/imagem-01.jpg"
+          alt="Mesa de antepastos e frios"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="mc-caption">
+          <span class="mc-tag">Destaque</span>
+          <h3>Mesa de Antepastos</h3>
+          <p>Frios selecionados, frutas, queijos e muito mais</p>
+        </div>
+      </div>
+      <div class="mc">
+        <img
+          src="img/imagem-02.jpg"
+          alt="Burrata com tomatinhos"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="mc-caption">
+          <span class="mc-tag">Especialidade</span>
+          <h3>Entradas Gourmet</h3>
+          <p>Burrata, bruschetta e canapés artesanais</p>
+        </div>
+      </div>
+      <div class="mc">
+        <img
+          src="img/imagem-03.jpg"
+          alt="Finger foods elegantes"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="mc-caption">
+          <span class="mc-tag">Finger Food</span>
+          <h3>Petiscos Finos</h3>
+          <p>Tortinhas, espetinhos e criações exclusivas</p>
+        </div>
+      </div>
+    </div>
+    <div class="menu-tags reveal">
+      <span class="m-tag">Comida Brasileira</span>
+      <span class="m-tag">Culinária Italiana</span>
+      <span class="m-tag">Confeitaria Artesanal</span>
+      <span class="m-tag">Finger Foods</span>
+      <span class="m-tag">Vegetariano</span>
+      <span class="m-tag">Personalizados</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section bg-white" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal-left">
+        <div class="about-stamp" aria-hidden="true">
+          <strong>+5</strong>
+          <span>anos</span>
+        </div>
+        <div class="about-img-main">
+          <img
+            src="img/imagem-05.jpg"
+            alt="Equipe Sabor e Afeto Gastronomia"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="about-img-accent">
+          <img
+            src="img/imagem-01.jpg"
+            alt="Mesa de buffet premium"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <div class="s-label">Quem somos</div>
+        <h2 class="s-title">Uma equipe apaixonada<br><em>pela boa gastronomia</em></h2>
+        <p>A <strong>Sabor &amp; Afeto Gastronomia</strong> nasceu da paixão pela culinária e do desejo de transformar cada evento em uma experiência afetiva e memorável.</p>
+        <p>Acreditamos que a boa comida tem o poder de unir pessoas, criar memórias e encher o coração de alegria. Cada prato é preparado com ingredientes frescos, técnica apurada e muito, muito carinho.</p>
+        <p>Nossa equipe dedicada trabalha com amor em cada detalhe — da apresentação ao serviço — para que você e seus convidados vivam momentos inesquecíveis.</p>
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-num" data-target="200" data-suffix="+">0+</span>
+            <div class="stat-lbl">Eventos realizados</div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="98" data-suffix="%">0%</span>
+            <div class="stat-lbl">Clientes satisfeitos</div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-target="5" data-suffix="+">0+</span>
+            <div class="stat-lbl">Anos de experiência</div>
+          </div>
+        </div>
+        <div class="about-action">
+          <a class="btn btn-wine btn-sm" href="#" data-modal-trigger>Solicitar orçamento</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testi-section" id="depoimentos">
+  <div class="container">
+    <div class="reveal section-heading-centered">
+      <div class="s-label label-centered">Depoimentos</div>
+      <h2 class="s-title">O que dizem <em>nossos clientes</em></h2>
+    </div>
+    <div class="testi-grid reveal-stagger">
+      <div class="testi-card">
+        <div class="stars" aria-label="5 estrelas">★★★★★</div>
+        <p class="testi-text">"A comida estava simplesmente incrível! Todos os convidados do casamento elogiaram muito. Serviço impecável e muito carinho em cada detalhe."</p>
+        <div class="testi-author">
+          <div class="t-avatar" aria-hidden="true">AM</div>
+          <div>
+            <div class="t-name">Ana &amp; Marcos</div>
+            <div class="t-event">Casamento · 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars" aria-label="5 estrelas">★★★★★</div>
+        <p class="testi-text">"Contratamos para o evento corporativo da empresa e superou todas as expectativas. Pontualidade, qualidade e sabor de verdade!"</p>
+        <div class="testi-author">
+          <div class="t-avatar" aria-hidden="true">CR</div>
+          <div>
+            <div class="t-name">Carla Ribeiro</div>
+            <div class="t-event">Evento Corporativo · 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars" aria-label="5 estrelas">★★★★★</div>
+        <p class="testi-text">"Minha festa de 15 anos ficou perfeita! A mesa de antepastos era um sonho. Recomendo de olhos fechados para qualquer evento!"</p>
+        <div class="testi-author">
+          <div class="t-avatar" aria-hidden="true">JS</div>
+          <div>
+            <div class="t-name">Juliana S.</div>
+            <div class="t-event">Festa de Debutante · 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section-sm bg-cream">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div class="cta-text">
+        <h2>Vamos criar algo especial juntos?</h2>
+        <p>Receba um orçamento personalizado para o seu evento em Gravataí e região.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-gold" href="#" data-modal-trigger>Solicitar Orçamento</a>
+        <a class="btn btn-ghost-light" href="https://wa.me/5551981215286" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section bg-white" id="contato">
+  <div class="container">
+    <div class="reveal section-heading-centered">
+      <div class="s-label label-centered">Contato</div>
+      <h2 class="s-title s-title-centered">Fale <em>conosco</em></h2>
+      <p class="s-desc s-desc-centered">Estamos prontos para transformar seu evento em uma memória inesquecível</p>
+    </div>
+    <div class="contact-grid reveal-stagger">
+      <a class="contact-card" href="https://wa.me/5551981215286" target="_blank" rel="noopener">
+        <div class="c-icon" aria-hidden="true">📱</div>
+        <div>
+          <div class="c-label">WhatsApp</div>
+          <div class="c-value">(51) 98121-5286</div>
+        </div>
+      </a>
+      <a class="contact-card" href="mailto:saboreafetogastronomia@gmail.com">
+        <div class="c-icon" aria-hidden="true">✉️</div>
+        <div>
+          <div class="c-label">E-mail</div>
+          <div class="c-value">saboreafetogastronomia@gmail.com</div>
+        </div>
+      </a>
+      <a class="contact-card" href="https://maps.google.com/?q=Gravataí,RS" target="_blank" rel="noopener">
+        <div class="c-icon" aria-hidden="true">📍</div>
+        <div>
+          <div class="c-label">Localização</div>
+          <div class="c-value">Gravataí, RS</div>
+        </div>
+      </a>
+      <a class="contact-card" href="https://www.instagram.com/saboreafetogastronomia/" target="_blank" rel="noopener">
+        <div class="c-icon" aria-hidden="true">📷</div>
+        <div>
+          <div class="c-label">Instagram</div>
+          <div class="c-value">@saboreafetogastronomia</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-logo">Sabor <em>&amp;</em> Afeto</div>
+  <div class="footer-tagline">Gastronomia com amor · Gravataí, RS</div>
+  <div class="footer-links">
+    <a href="#servicos">Serviços</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#contato">Contato</a>
+  </div>
+  <div class="footer-copy">© 2026 · Sabor &amp; Afeto Gastronomia · Todos os direitos reservados</div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT ===== -->
+<a
+  class="wa-float"
+  href="https://wa.me/5551981215286"
+  target="_blank"
+  rel="noopener"
+  title="Falar no WhatsApp"
+  aria-label="Abrir conversa no WhatsApp"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- ===== MODAL ===== -->
+<div
+  class="modal-overlay"
+  id="modalOverlay"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modalTitle"
+  data-modal-overlay
+>
+  <div class="modal">
+    <button class="modal-close" data-modal-close aria-label="Fechar">✕</button>
+    <div id="modalForm">
+      <h3 id="modalTitle">Solicitar Orçamento</h3>
+      <p>Preencha os dados abaixo e entraremos em contato em breve!</p>
+      <div class="form-group">
+        <label for="nome">Seu nome</label>
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Ex: Maria Silva"
+          autocomplete="name"
+          enterkeyhint="next"
+        />
+      </div>
+      <div class="form-group">
+        <label for="tel">Telefone / WhatsApp</label>
+        <input
+          type="tel"
+          id="tel"
+          name="tel"
+          placeholder="(51) 98121-5286"
+          autocomplete="tel"
+          inputmode="tel"
+          enterkeyhint="next"
+        />
+      </div>
+      <div class="form-group">
+        <label for="tipo">Tipo de evento</label>
+        <select id="tipo" name="tipo">
+          <option value="">Selecione...</option>
+          <option>Casamento</option>
+          <option>Evento Corporativo</option>
+          <option>Aniversário</option>
+          <option>Festa de Debutante</option>
+          <option>Chá / Baby Shower</option>
+          <option>Coffee Break</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="data">Data do evento</label>
+        <input
+          type="date"
+          id="data"
+          name="data"
+          autocomplete="off"
+        />
+      </div>
+      <div class="form-group">
+        <label for="convidados">Número de convidados</label>
+        <input
+          type="number"
+          id="convidados"
+          name="convidados"
+          placeholder="Ex: 100"
+          min="1"
+          inputmode="numeric"
+          enterkeyhint="next"
+        />
+      </div>
+      <div class="form-group">
+        <label for="mensagem">Mensagem (opcional)</label>
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          placeholder="Conte mais sobre o seu evento..."
+          enterkeyhint="send"
+        ></textarea>
+      </div>
+      <button
+        class="btn btn-wine form-submit"
+        data-form-submit
+        type="button"
+      >
+        Enviar solicitação ✦
+      </button>
+    </div>
+    <div class="form-success" id="formSuccess">
+      <span class="check" aria-hidden="true">✅</span>
+      <h3 class="success-title">Mensagem enviada!</h3>
+      <p class="success-message">Recebemos sua solicitação e entraremos em contato em breve. Obrigada!</p>
+      <button class="btn btn-wine success-close" data-modal-close type="button">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
